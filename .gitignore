@@ -1,0 +1,58 @@
+# ============================
+# Frontend (React / Vite / Node)
+# ============================
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+
+# ============================
+# Backend (Java / Spring Boot / Maven)
+# ============================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Локальные конфиги с паролями/секретами
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# ============================
+# Database / SQL (локальные дампы)
+# ============================
+*.dump
+*.backup
+*.bak
+
+# ============================
+# IDE (IntelliJ IDEA / VS Code)
+# ============================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+!.vscode/extensions.json
+
+# ============================
+# OS (Windows / macOS / Linux)
+# ============================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
